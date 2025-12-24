@@ -1,0 +1,7 @@
+{
+  "name": "CENTRO EDUCACIONAL SHEKINAH- Sistema de Gestão Escolar",
+  "description": "Uma plataforma completa para gestão escolar, incluindo registro de alunos, gerador de provas com IA, controle financeiro detalhado, inventário e comunicação integrada.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
